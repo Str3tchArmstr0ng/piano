@@ -1,0 +1,1 @@
+{"name": "GershonFX Keys", "short_name": "GsFX Keys", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#0d1a19", "theme_color": "#0d1a19", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}, {"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}
