@@ -1,0 +1,6 @@
+Songbook reader, used by GershonFX Keys. Everything here runs on the visitor's own device.
+
+Uses homr (https://github.com/liebharc/homr), licensed under AGPL-3.0 with an additional permission. See LICENSE-homr.txt and LICENSE_EXCEPTION.md. It is unchanged, and its complete source is in py/homr-1.0.0-py3-none-any.whl (a wheel is a zip file).
+Model weights: homr model weights by the homr contributors, https://github.com/liebharc/homr, licensed under CC BY-SA 4.0. Changed only by storing segnet, encoder, numbers, relations and pieces in half precision.
+Text models: PP-OCR by PaddlePaddle, from RapidOCR, Apache-2.0. Stored in half precision.
+Pyodide (MPL-2.0), NumPy (BSD), OpenCV (Apache-2.0), Pillow (MIT-CMU), typing_extensions (PSF), ONNX Runtime Web (MIT).
