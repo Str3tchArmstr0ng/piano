@@ -9,4 +9,3 @@ Songs, progress and backups stay in the browser on your own device. **Do not upl
 - Online scores: [MuseTrainer library](https://github.com/musetrainer/library), loaded from its own repository on request.
 - Music symbols: Bravura, copyright Steinberg Media Technologies GmbH, SIL Open Font License 1.1.
 - Headings: Bricolage Grotesque, SIL Open Font License 1.1.
-- Piano sound: [Salamander Grand Piano V3](https://archive.org/details/SalamanderGrandPianoV3) by Alexander Holm, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Two loudness layers, mixed to mono, trimmed, leveled and compressed.
